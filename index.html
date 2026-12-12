@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>若暘｜財庫與運勢檢測</title>
+<meta name="claude:search" content="免費的線上命理檢測網站，用三張雷諾曼牌看財庫（天庫、地庫、水庫）狀態，或用雷諾曼與塔羅確認運勢有沒有受到流年、業力、冤親債主、卡到、偏神等能量干擾。使用者填寫姓名生日、回答問題、抽牌後得到簡短結果與建議的道教儀式方向。畫面是夜色水墨：深墨底、下方雲霧繚繞的山巒與松樹透出暖光，置中兩行米白大字「財庫檢測」「運勢檢測」，配細金線與金色小字，右上角一枚朱紅印章。">
+<meta name="description" content="用三張雷諾曼牌，看見你的財庫狀態，以及讓運勢卡住的能量干擾。">
+<meta property="og:title" content="若暘｜財庫與運勢檢測">
+<meta property="og:description" content="錢留不住、運勢卡卡？用三張雷諾曼牌，先看清楚卡在哪裡。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 莊重、神秘，像走進一座點著燈的老廟
+   IDEA 一幅絹本古畫：深褐底、金箔點點、金線框、四角祥雲，底下是青綠山水與廟宇剪影
+   PICTURE 香爐上方三張雷諾曼牌與裊裊香煙，標題直書，像廟宇海報
+   COLOUR 深褐為底、金色為主、米白字；只用一套深色，跟若暘 IG 的古畫風一致
+   TYPE Noto Serif TC，標題 900、內文 500；LAYOUT 手機單欄，最寬 520px */
+:root{color-scheme:dark;--bg:#1e140c;--paper:rgba(40,27,16,.86);--ink:#f3e6c4;--muted:#c4a777;--red:#d8b25e;--red-ink:#1e140c;--line:#a8843a;--soft:#3a2a1a;--gold:#d8b25e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 55% at 50% 0%,#5a3f22,transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='150' viewBox='0 0 220 150'%3E%3Cg fill='none' stroke='%23d4a94f' stroke-width='1' stroke-linecap='round' opacity='.16'%3E%3Cpath d='M20 80c-8 0-12-10-4-15c2-10 16-12 21-4c5-9 20-8 22 2c9-3 17 6 12 13c-2 3-5 4-8 4z'/%3E%3Cpath d='M33 68c3-4 9-3 10 1c1 3-2 6-5 5'/%3E%3Cpath d='M140 30c-6 0-9-7-3-11c2-7 12-9 15-3c4-6 15-6 16 2c7-2 12 4 9 9c-2 2-4 3-6 3z'/%3E%3Cpath d='M150 21c2-3 7-2 7 1c1 2-1 4-4 4'/%3E%3C/g%3E%3Cg fill='%23e6c372'%3E%3Ccircle cx='12' cy='20' r='.9' opacity='.5'/%3E%3Ccircle cx='96' cy='12' r='1.2' opacity='.35'/%3E%3Ccircle cx='180' cy='96' r='.8' opacity='.5'/%3E%3Ccircle cx='60' cy='130' r='1.4' opacity='.3'/%3E%3Ccircle cx='130' cy='120' r='.7' opacity='.6'/%3E%3Ccircle cx='200' cy='60' r='1' opacity='.4'/%3E%3Ccircle cx='86' cy='60' r='.6' opacity='.5'/%3E%3Ccircle cx='160' cy='140' r='1' opacity='.35'/%3E%3C/g%3E%3C/svg%3E") 0 0/220px 150px,linear-gradient(180deg,#2c1d10,#1e140c 60%);color:var(--ink);font:500 16px/1.75 "Noto Serif TC","Songti TC","PMingLiU",serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;left:0;right:0;bottom:0;height:46vh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 420' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%235f6650'/%3E%3Cstop offset='1' stop-color='%231e140c'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23443a28'/%3E%3Cstop offset='1' stop-color='%231e140c'/%3E%3C/linearGradient%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='3'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b)'%3E%3Cpath d='M0 260 C60 200 90 150 130 170 C170 120 210 110 250 150 C290 90 330 80 370 140 C420 170 450 200 500 230 C560 160 600 120 660 150 C720 100 770 110 800 170 C860 140 900 160 960 200 C1020 130 1080 140 1130 190 L1200 220 V420 H0Z' fill='url(%23a)' opacity='.45'/%3E%3Cpath d='M0 320 C80 270 140 250 200 280 C260 230 320 220 380 270 C440 300 500 310 560 290 C640 240 700 250 760 290 C840 320 900 300 960 270 C1040 240 1120 260 1200 300 V420 H0Z' fill='url(%23c)' opacity='.8'/%3E%3C/g%3E%3Cg fill='%23140d08' opacity='.85'%3E%3Cpath d='M820 262 l26-12 l26 12 h-8 v18 h-36 v-18z'/%3E%3Cpath d='M836 248 l10-6 l10 6z'/%3E%3C/g%3E%3Cpath d='M0 380 C200 350 380 370 600 360 C820 350 1000 372 1200 355 V420 H0Z' fill='%231e140c'/%3E%3C/svg%3E") bottom center/cover no-repeat;pointer-events:none;z-index:0}
+.wrap{max-width:520px;margin:0 auto;padding:20px 18px 64px;position:relative;z-index:1}
+.talis{background:var(--paper);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-7px;padding:32px 22px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.45);backdrop-filter:blur(2px)}
+.talis::before,.talis::after{content:"";position:absolute;top:10px;width:46px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%23d4a94f' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M6 30c-5 0-6-8 0-9c1-7 11-8 13-2c4-5 13-3 12 4c5 0 7 6 2 8z'/%3E%3Cpath d='M14 22c2-3 6-2 6 1c0 2-2 3-4 2'/%3E%3Cpath d='M40 34h18M48 28h10'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+.talis::before{left:10px}.talis::after{right:10px;transform:scaleX(-1)}
+h1,h2,h3{font-weight:900;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:28px;color:#fbf2da;letter-spacing:.08em;text-shadow:0 0 18px rgba(216,178,94,.35)}h3{font-size:19px;color:#f6e9c6}
+p{margin:.5em 0}.muted{color:var(--muted);font-size:14px}
+.screen{display:none}.screen.on{display:block;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.btn{display:block;width:100%;min-height:52px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-5px;background:linear-gradient(180deg,#e7c77e,#b88a35);color:#1e140c;font:900 18px "Noto Serif TC",serif;padding:12px;cursor:pointer;text-align:center;text-decoration:none;letter-spacing:.08em}
+.btn.ghost{background:rgba(30,20,12,.6);color:var(--gold)}.btn:disabled{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.stack>*+*{margin-top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- 封面 -->
+<style>
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;align-items:center;padding-top:40px}
+.vt{writing-mode:vertical-rl;font-size:clamp(40px,11vw,52px);font-weight:900;color:#fbf2da;letter-spacing:.12em;line-height:1.1;text-shadow:0 0 24px rgba(216,178,94,.45);border-left:1px solid var(--gold);padding-left:10px;margin:0}
+.vs{writing-mode:vertical-rl;font-size:14px;color:var(--gold);letter-spacing:.35em;position:absolute;right:16px;top:48px}
+.orbs{display:flex;gap:6px;justify-content:center;margin-bottom:8px}
+.orbs span{width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:20px;box-shadow:inset 0 0 0 3px rgba(30,20,12,.9),inset 0 0 0 4px rgba(216,178,94,.5)}
+.pic{display:block;width:100%;height:auto}
+.hero .lead{grid-column:1/-1;margin-top:10px}
+.pick{display:grid;gap:12px;margin-top:18px}
+.choice{display:block;width:100%;text-align:left;background:linear-gradient(110deg,rgba(60,40,22,.95),rgba(30,20,12,.9));border:1px solid var(--line);padding:18px 16px 16px 30px;position:relative;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.choice::before{content:"";position:absolute;left:14px;top:18px;bottom:18px;width:4px;background:#f6ecd2;border-radius:2px}
+.choice b{display:block;font-size:22px;font-weight:900;color:#fbf2da;letter-spacing:.1em}
+.choice em{display:block;font-style:normal;font-size:12px;color:var(--gold);letter-spacing:.3em;border-bottom:1px solid rgba(216,178,94,.45);padding-bottom:4px;margin:2px 0 6px}
+.choice span{font-size:14px;color:var(--muted)}
+.about{margin-top:18px;font-size:15px}
+.about a{color:var(--gold)}
+</style>
+<section class="screen on" id="s-cover">
+  <div class="cover2">
+    <div class="seal" aria-hidden="true">若暘</div>
+    <p class="kicker">免 費 檢 測</p>
+    <div class="gline" aria-hidden="true"></div>
+    <h1 class="sr">若暘｜財庫與運勢檢測</h1>
+    <button class="choice" data-test="wealth"><b>財庫檢測</b><em>天庫・地庫・水庫</em><span class="go">點我開始檢測</span></button>
+    <button class="choice" data-test="energy"><b>運勢檢測</b><em>雷諾曼・神佛連結・因果業力</em><span class="go">點我開始檢測</span></button>
+    <div class="scroll" aria-hidden="true">往下看說明</div>
+  </div>
+  <div class="talis lead2">
+    <p>錢明明有賺卻留不住、運勢總在最後一步卡住，不一定是你不夠努力。有時是財庫破了口，有時是看不見的能量在拉著你。用三張雷諾曼牌，先看清楚卡在哪裡。</p>
+  </div>
+  <div class="talis about">
+    <h3>關於若暘</h3>
+    <p>我用雷諾曼占卜結合神佛連結，幫你看見運勢背後的因果。檢測免費，結果僅供參考；想深入了解或需要處理，歡迎加官方 LINE 預約。</p>
+    <p><a href="https://lin.ee/OQ5AJd2" target="_blank" rel="noopener">官方 LINE 預約</a>　｜　<a href="https://www.instagram.com/ramos0408sun/" target="_blank" rel="noopener">IG @ramos0408sun</a></p>
+    <p class="credit">使用牌卡：阿谷老師《前世今生雷諾曼》（<a href="https://www.zeczec.com/projects/memory-renoman" target="_blank" rel="noopener">嘖嘖專案</a>）・Nemo老師《陰陽師塔羅》</p>
+  </div>
+</section>
+
+<!-- 基本資料 -->
+<style>
+label.f{display:block;font-weight:700;margin-top:16px}
+label.f small{font-weight:500;color:var(--muted);font-size:13px;display:block}
+input,select{width:100%;min-height:48px;margin-top:6px;border:1px solid var(--line);background:rgba(20,13,8,.7);color-scheme:dark;color:var(--ink);font:500 16px "Noto Serif TC",serif;padding:8px 12px;border-radius:0;-webkit-appearance:none;appearance:none}
+.err{color:var(--red);font-size:14px;min-height:1.6em;margin-top:8px}
+.step{font-size:13px;color:var(--muted);letter-spacing:.15em;margin-bottom:6px}
+</style>
+<section class="screen" id="s-profile">
+  <div class="talis">
+    <div class="step" id="p-step">第一步・請示資料</div>
+    <h2 id="p-title">財庫檢測</h2>
+    <p class="muted">請填寫本名與生日。同一個人在同一週內重新檢測，會得到相同的牌與結果。</p>
+    <label class="f">本名<small>請用身分證上的中文全名</small><input id="i-name" autocomplete="name" maxlength="12"></label>
+    <label class="f">國曆生日<input id="i-bday" type="date" min="1920-01-01"></label>
+    <label class="f">生肖<select id="i-zod"><option value="">請選擇</option></select></label>
+    <div class="err" id="p-err"></div>
+    <div class="stack"><button class="btn" id="p-next">下一步</button><button class="btn ghost" data-go="s-cover">返回</button></div>
+  </div>
+</section>
+
+<!-- 問題 -->
+<style>
+.q{margin-top:20px}.q h3{font-size:17px;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;min-height:48px;padding:10px 14px 10px 44px;margin-top:8px;border:1px solid var(--line);background:rgba(20,13,8,.6);color:var(--ink);font:500 16px/1.5 "Noto Serif TC",serif;cursor:pointer;position:relative}
+.opt::before{content:"";position:absolute;left:14px;top:50%;width:16px;height:16px;margin-top:-8px;border:2px solid var(--line)}
+.opt.sel{background:var(--red);color:var(--red-ink)}.opt.sel::before{background:var(--red-ink);border-color:var(--red-ink)}
+.radio .opt::before{border-radius:50%}
+</style>
+<section class="screen" id="s-quiz">
+  <div class="talis">
+    <div class="step">第二步・照實回答</div>
+    <h2 id="q-title"></h2>
+    <p class="muted" id="q-hint"></p>
+    <div id="q-box"></div>
+    <div class="err" id="q-err"></div>
+    <div class="stack"><button class="btn" id="q-next">開始抽牌</button><button class="btn ghost" data-go="s-profile">上一步</button></div>
+  </div>
+</section>
+
+<!-- 抽牌 -->
+<style>
+.deck{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.card{aspect-ratio:1086/1507;perspective:700px;cursor:pointer;border:0;padding:0;background:none}
+.card .in{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.face,.back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--line)}
+.back{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='120' viewBox='0 0 180 120'%3E%3Cg fill='none' stroke='%23a8802f' stroke-width='1.2' stroke-linecap='round' opacity='.35'%3E%3Cpath d='M20 70c-8 0-12-10-4-15c2-10 16-12 21-4c5-9 20-8 22 2c9-3 17 6 12 13c-2 3-5 4-8 4z'/%3E%3Cpath d='M33 58c3-4 9-3 10 1c1 3-2 6-5 5'/%3E%3Cpath d='M54 60c2-3 7-2 7 2'/%3E%3Cpath d='M110 25c-6 0-9-7-3-11c2-7 12-9 15-3c4-6 15-6 16 2c7-2 12 4 9 9c-2 2-4 3-6 3z'/%3E%3Cpath d='M120 16c2-3 7-2 7 1c1 2-1 4-4 4'/%3E%3C/g%3E%3C/svg%3E") center/90px 60px,linear-gradient(160deg,#6e4726,#3b2312);display:grid;place-items:center;color:#e9cf8e;font:900 22px "Noto Serif TC",serif}
+.back::after{content:"";position:absolute;inset:5px;border:1px solid #c49a42;opacity:.8}
+.card:not(.tc) .back{background:url(cards/back.jpg) center/cover no-repeat,#000;border-color:#3a2a14}
+.card:not(.tc) .back::after{display:none}
+.credit{font-size:13px;color:var(--gold);opacity:.85;text-align:center;margin-top:14px;line-height:1.7}
+.credit a{color:inherit}
+.face{transform:rotateY(180deg);background:#0c0b0a;overflow:hidden}
+.face img{display:block;width:100%;height:100%;object-fit:cover}
+.face .n{position:absolute;top:4px;left:6px;font-size:12px;color:var(--muted)}
+.face b{font-size:clamp(18px,5.5vw,24px);font-weight:900;color:var(--red);line-height:1.1}
+.face small{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.3}
+.card.picked{transform:translateY(-8px);transition:transform .3s}.card.picked .back{box-shadow:0 0 0 3px var(--ink)}
+.card.dim{opacity:.35;cursor:default}
+.reveal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.reveal .lab{text-align:center;font-weight:900;margin-bottom:6px}
+.reveal .card{cursor:default;width:100%}
+.count{font-weight:900;color:var(--red)}
+</style>
+<section class="screen" id="s-draw">
+  <div class="talis">
+    <div class="step">第三步・憑直覺抽牌</div>
+    <h2 id="d-title">靜心抽三張牌</h2>
+    <p class="muted" id="d-hint"></p>
+    <div id="d-area"></div>
+  </div>
+</section>
+
+<!-- 塔羅確認 -->
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;margin-top:16px}
+.tcell{text-align:center}
+.card.tc{width:100%;aspect-ratio:413/709;display:block}
+.card.tc .back{background:url(tarot/back.jpg) center/cover no-repeat,url(https://lamp.mikoherbhealing.com/img/cards/back.jpg) center/cover no-repeat,#3b2312}
+.card.tc .back::after{display:none}
+.face.rev img{transform:rotate(180deg)}
+.tl{font-weight:900;margin-top:6px;font-size:15px;line-height:1.3}
+.ta{min-height:44px;font-size:12px;color:var(--muted);line-height:1.4}
+.yn{display:inline-block;font-weight:900;font-size:14px;padding:0 10px;border:2px solid var(--line);margin:4px 0 2px}
+.yn.y{background:var(--red);color:var(--red-ink)}.ta small{display:block}
+.item.no h3{color:var(--muted)}
+</style>
+<section class="screen" id="s-tarot">
+  <div class="talis">
+    <div class="step">第四步・確認干擾來源</div>
+    <h2>塔羅確認</h2>
+    <p class="muted">每個干擾來源各對應一張塔羅牌。正位代表「是」，逆位代表「否」。一張一張翻開，或按「全部翻開」。</p>
+    <div id="t-area"></div>
+  </div>
+</section>
+
+<!-- 分析中 -->
+<style>
+.load{text-align:center;padding:40px 10px}
+.load .ring{width:84px;height:84px;margin:0 auto 18px;border:3px solid var(--line);border-top-color:var(--red);border-radius:50%;animation:sp 1.4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.load p{font-weight:700;font-size:18px}
+</style>
+<section class="screen" id="s-load">
+  <div class="talis load"><div class="ring"></div><p id="l-text">點香請示中…</p><p class="muted">請保持平靜，不要離開頁面</p></div>
+</section>
+
+<!-- 結果 -->
+<style>
+.res h2{font-size:26px}
+.over{font-size:17px;font-weight:700;color:#fbf2da;border-left:4px solid #f6ecd2;padding:2px 0 2px 12px;margin:14px 0}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.mini div{border:1px solid var(--line);background:rgba(20,13,8,.6);text-align:center;padding:6px 4px 8px}
+.mini img{display:block;width:100%;aspect-ratio:1086/1507;object-fit:cover;margin-bottom:6px}
+.mini em{display:block;font-style:normal;font-size:12px;color:var(--muted)}
+.mini b{color:var(--red);font-size:18px}
+.item{border-top:2px solid var(--line);padding:14px 0 4px}
+.item .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.lv{font-size:13px;font-weight:900;padding:1px 10px;border:2px solid var(--line);white-space:nowrap}
+.lv.l3{background:var(--red);color:var(--red-ink)}.lv.l2{background:var(--soft)}.lv.l1{background:transparent;color:var(--muted)}
+.bar{height:12px;border:1px solid var(--line);background:rgba(20,13,8,.7);margin:8px 0 4px}
+.bar span{display:block;height:100%;background:var(--red)}
+.pct{font-weight:900;font-size:20px;color:var(--red);white-space:nowrap}
+.rec{background:linear-gradient(180deg,rgba(80,55,28,.95),rgba(40,27,16,.95));color:var(--ink);padding:18px;margin-top:18px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px}
+.rec b{color:#fbf2da}.rec .pr{color:var(--gold)}
+.rec h3{font-size:18px}.rec p{margin:.4em 0 0}
+.rec .r{border-top:1px solid currentColor;padding-top:10px;margin-top:10px}
+.rec .r b{font-size:18px}
+.rec .pr{display:table;margin:6px 0 2px;font-size:14px;font-weight:700;padding:0 8px;border:1px solid currentColor;opacity:.9}
+.cta{margin-top:18px}
+.note{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+.foot{font-size:13px;color:var(--muted);text-align:center;margin-top:24px;line-height:1.6}
+</style>
+<section class="screen" id="s-result">
+  <div class="talis res" id="r-box"></div>
+  <div class="stack cta">
+    <button class="btn copy" id="r-copy">複製檢測結果</button>
+    <a class="btn" id="r-cta" href="https://lin.ee/OQ5AJd2" target="_blank" rel="noopener">官方 LINE 預約</a>
+    <p class="note">先按「複製檢測結果」，再開啟若暘的官方 LINE，把結果貼上傳給我，我會依你的結果安排。</p>
+    <button class="btn ghost" id="r-other"></button>
+    <button class="btn ghost" data-go="s-cover">回到首頁</button>
+  </div>
+  <p class="credit">使用牌卡：阿谷老師《前世今生雷諾曼》・Nemo老師《陰陽師塔羅》</p>
+</section>
+
+<p class="foot">本檢測為民俗信仰與占卜參考，<br>不能取代醫療、法律或財務的專業建議。<br>© 若暘</p>
+</div>
+
+<style id="theme">
+/* 若暘・水墨夜山：深墨底、米白大字、細金線、朱紅印章；字體 四季春 */
+@font-face{font-family:"SweiSpring";src:url(fonts/sweispring-black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"SweiSpring";src:url(fonts/sweispring-medium.woff2) format("woff2");font-weight:500 700;font-display:swap}
+:root{color-scheme:dark;--bg:#1b1916;--paper:rgba(22,20,17,.72);--ink:#efe4cc;--muted:#b7a688;--red:#c9a15a;--red-ink:#1b1916;--line:rgba(201,161,90,.38);--soft:rgba(201,161,90,.16);--gold:#c9a15a}
+body{background:#1b1916;color:var(--ink);font-family:"SweiSpring","Noto Serif TC","Songti TC",serif}
+body::before{top:0;height:auto;background:url(img/bg-dark.jpg) center bottom/cover no-repeat,#1b1916}
+button,input,select,.btn,.opt{font-family:inherit!important}
+.talis{border-radius:20px;outline:0;border:1px solid var(--line);background:linear-gradient(180deg,rgba(30,27,23,.78),rgba(20,18,15,.8));box-shadow:0 18px 40px rgba(0,0,0,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:30px 22px}
+.talis::before,.talis::after{display:none}
+h1,h2,h3{font-family:"SweiSpring","Noto Serif TC",serif}
+h2{color:#f4ead4;text-shadow:0 2px 18px rgba(0,0,0,.6);letter-spacing:.08em;font-size:30px}
+h2::after{content:"";display:block;width:100%;max-width:220px;height:1px;margin-top:14px;background:linear-gradient(90deg,#c9a15a,rgba(201,161,90,0))}
+h3{color:#f1e4c6}
+.muted,.step,.note,.foot{color:var(--muted)}
+.step{color:#c9a15a;letter-spacing:.3em}
+.btn{border-radius:999px;outline:0;border:1px solid rgba(232,200,130,.7);background:linear-gradient(180deg,#d9b56a,#a9803a);color:#1d1710;font-weight:900;letter-spacing:.12em;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 22px rgba(217,181,106,.25)}
+.btn.ghost{background:rgba(20,18,15,.55);color:#e6cf9c;border:1px solid var(--line);box-shadow:none}
+.btn:disabled{opacity:.4}
+input,select{border-radius:14px;border:1px solid var(--line);background:rgba(12,11,9,.6);color:var(--ink);color-scheme:dark}
+.opt{border-radius:14px;border:1px solid var(--line);background:rgba(12,11,9,.5);color:var(--ink)}
+.opt::before{border-radius:6px;border-color:#c9a15a}
+.radio .opt::before{border-radius:50%}
+.opt.sel{background:rgba(201,161,90,.18);border-color:#d9b56a;color:#fbeed2}.opt.sel::before{background:#d9b56a;border-color:#d9b56a}
+.err{color:#e58b6a}
+.card .face,.card .back{border-radius:10px;overflow:hidden;border-color:rgba(201,161,90,.5)}
+.card.picked .back{box-shadow:0 0 0 2px #d9b56a,0 0 20px rgba(217,181,106,.5)}
+.mini div{border-radius:14px;border-color:var(--line);background:rgba(12,11,9,.5)}
+.mini img{border-radius:8px}
+.mini b,.pct,.count{color:#e2c07a}
+.over{color:#f4ead4;border-left:0;padding-left:16px;position:relative}
+.over::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,#d9b56a,rgba(217,181,106,.1))}
+.item{border-top:0;background:linear-gradient(90deg,rgba(201,161,90,.45),rgba(201,161,90,0)) left top/100% 1px no-repeat}
+.lv,.yn{border-radius:999px;border-width:1px;border-color:var(--line)}
+.yn.y,.lv.l3{background:#8e2a1c;color:#fbe9d0;border-color:#b0452f}
+.lv.l2{background:var(--soft)}
+.bar{border-radius:999px;overflow:hidden;border-color:var(--line);background:rgba(12,11,9,.6)}
+.bar span{background:linear-gradient(90deg,#a9803a,#e2c07a)}
+.rec{border-radius:18px;outline:0;border:1px solid rgba(217,181,106,.5);background:linear-gradient(180deg,rgba(48,38,28,.9),rgba(26,22,18,.92));color:#ead9b6;box-shadow:inset 0 0 40px rgba(201,161,90,.08)}
+.rec h3{color:#e2c07a;letter-spacing:.2em}.rec b{color:#f7ead0}.rec .pr{color:#e2c07a;border-radius:999px;padding:1px 12px;border-color:rgba(217,181,106,.6)}
+.rec .r{border-top:0;background:linear-gradient(90deg,rgba(217,181,106,.4),rgba(217,181,106,0)) left top/100% 1px no-repeat}
+.face .n,.face small{color:#b7a688}
+.load .ring{border-color:var(--line);border-top-color:#d9b56a}
+.about a,.credit{color:#d9b56a}
+.credit,.foot,.note{text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 封面：照參考圖，置中大字 */
+.cover2{position:relative;min-height:calc(100svh - 40px);display:flex;flex-direction:column;align-items:center;padding:96px 0 40px;text-align:center}
+.cover2 .seal{position:absolute;right:4px;top:8px;writing-mode:vertical-rl;background:linear-gradient(160deg,#a33522,#7a2014);color:#f6dcc4;font-weight:900;font-size:19px;line-height:1.05;padding:9px 7px;letter-spacing:.08em;border-radius:7px;box-shadow:inset 0 0 0 2px rgba(122,32,20,.9),inset 0 0 0 3px rgba(246,220,196,.45),0 4px 14px rgba(0,0,0,.5)}
+.kicker{margin:0;font-size:20px;font-weight:700;letter-spacing:.5em;color:#efe4cc;padding-left:.5em}
+.gline{width:min(78%,320px);height:1px;margin:16px 0 34px;background:linear-gradient(90deg,rgba(201,161,90,0),#c9a15a 20%,#c9a15a 80%,rgba(201,161,90,0))}
+.choice{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;width:100%;cursor:pointer;padding:6px 0 40px;-webkit-tap-highlight-color:transparent}
+.choice::before{display:none}
+.choice b{font-family:"SweiSpring","Noto Serif TC",serif;font-weight:900;font-size:clamp(60px,18vw,84px);line-height:1.05;letter-spacing:.04em;color:#f3e8d0;text-shadow:0 4px 24px rgba(0,0,0,.7),0 0 30px rgba(243,232,208,.12);transition:transform .25s,text-shadow .25s}
+.choice em{border:0;background:none;padding-bottom:0;font-style:normal;margin-top:10px;font-size:17px;font-weight:700;letter-spacing:.32em;color:#c9a15a;padding-left:.32em}
+.choice .go{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:700;letter-spacing:.2em;color:#f0dcae;padding:9px 18px 9px 24px;border:1px solid rgba(217,181,106,.75);border-radius:999px;background:rgba(201,161,90,.12);box-shadow:0 0 18px rgba(217,181,106,.25);animation:glow 2.6s ease-in-out infinite}
+.choice .go::after{content:"›";font-size:22px;line-height:1;margin-top:-3px}
+.choice+.choice .go{animation-delay:1.3s}
+.choice:hover b,.choice:focus-visible b{transform:translateY(-2px);text-shadow:0 4px 24px rgba(0,0,0,.7),0 0 34px rgba(243,232,208,.3)}
+.choice:active b{transform:scale(.98)}
+.choice:focus-visible .go{outline:2px solid #d9b56a;outline-offset:3px}
+@keyframes glow{0%,100%{box-shadow:0 0 12px rgba(217,181,106,.2);background:rgba(201,161,90,.1)}50%{box-shadow:0 0 26px rgba(217,181,106,.5);background:rgba(201,161,90,.22)}}
+.scroll{margin-top:auto;font-size:13px;letter-spacing:.3em;color:rgba(239,228,204,.7)}
+.scroll::after{content:"";display:block;width:1px;height:28px;margin:8px auto 0;background:linear-gradient(#c9a15a,transparent)}
+.lead2{margin-top:10px}.lead2 p{margin:0}
+.about{margin-top:16px}
+.btn.copy{background:rgba(201,161,90,.14);color:#f3dfae;border:1px solid rgba(232,200,130,.8);box-shadow:0 0 16px rgba(217,181,106,.2)}
+.btn.copy::before{content:"";display:inline-block;width:14px;height:16px;margin-right:8px;vertical-align:-2px;border:1.5px solid currentColor;border-radius:3px;box-shadow:3px -3px 0 -1.5px rgba(0,0,0,0),3px -3px 0 0 currentColor}
+.btn.copy.done{background:rgba(120,160,90,.25);border-color:#9fc27a;color:#e4f2d0}
+.btn.copy.done::before{display:none}
+</style>
+<script>
+{
+const IG_DM='https://ig.me/m/ramos0408sun';
+const ZOD='鼠牛虎兔龍蛇馬羊猴雞狗豬'.split('');
+const C=[null,'騎士','幸運草','船','房子','樹','雲','蛇','棺材','花束','鐮刀','鞭子','小鳥','小孩','狐狸','熊','星辰','送子鳥','犬','高塔','庭園','高山','道路','老鼠','心','戒指','書本','信件','男人','女人','花','太陽','月亮','鑰匙','魚','錨','十字架'];
+const KW=[null,'消息・行動','小幸運','遠方・流動','家・根基','根源・身心','迷霧・不明','糾纏・小人','結束・沉重','禮物・好意','突發・切斷','反覆・衝突','口舌・焦慮','新的開始','算計・防備','力量・資源','指引・希望','轉變','貴人・忠誠','權威・孤立','人群・場合','阻礙・延遲','抉擇・道路','耗損・流失','情感','約定・循環','祕密・未知','訊息・文件','男性能量','女性能量','長輩・清淨','成功・光明','名聲・情緒','解答・打開','財富・流動','穩定・守住','業力・承擔'];
+
+/* 運勢能量檢測：三張雷諾曼看有沒有阻礙；有的話，每個干擾來源抽一張塔羅，正位＝是、逆位＝否。勾選的狀況不影響結果。 */
+const OB=[6,7,8,10,11,14,19,21,23,32,36];
+const LM=[null,
+'有消息或變動正在靠近，事情會比你想的來得快，出入與行動的節奏要留意。',
+'卡關中還留著一點小幸運，貴人或轉機會在不經意的時候出現。',
+'能量在流動、想往外走，換環境的念頭變多，運勢正在轉換期。',
+'家與根基的能量被牽動，家運、住處或家人的狀況正在影響你。',
+'根源的能量浮上來，祖先、身體與長期累積的狀態需要慢慢照顧。',
+'運勢像被一層霧罩住，看不清方向，容易心神不寧、反覆猶豫。',
+'有糾纏的能量和小人在旁，事情繞來繞去，很難一次解決。',
+'有沉重、需要結束的能量壓著，舊的不走，新的就進不來。',
+'有人釋出善意，運勢裡帶著好意與禮物，適合接受別人的幫忙。',
+'有突發、切斷的能量，容易遇到意外的變化或破口，出入要小心。',
+'同樣的衝突反覆上演，口舌是非與內耗正在消磨你的能量。',
+'口舌和焦慮比較多，訊息雜亂，心也跟著靜不下來。',
+'有新的開始正在萌芽，適合從小事重新出發。',
+'身邊有算計或不真誠的能量，需要多一分防備，也別讓自己太累。',
+'力量與資源在身邊，但也可能被強勢的人或長輩的能量壓著。',
+'神明的指引還在，方向其實是清楚的，只要你願意相信。',
+'運勢正在轉變，環境或心境的改變會帶來新的局面。',
+'身邊有忠誠的貴人，願意陪你走過這段卡關。',
+'有孤立、被壓著的感覺，容易覺得求助無門、只能自己扛。',
+'人群與場合的能量多，外出、聚會時容易沾到雜氣。',
+'眼前像有一座山擋著，事情延遲、進度慢，需要耐心和外力幫忙。',
+'站在岔路口，抉擇多也容易舉棋不定，出入交通要多留意。',
+'能量和財運在默默流失，像有破口一樣，越撐越累。',
+'情感的能量很重，心軟或感情上的牽絆影響了你的運勢。',
+'有一個約定或循環還沒了結，同樣的課題會反覆回來。',
+'有還沒被看清的原因，答案藏在你還沒注意到的地方。',
+'有訊息或文件要處理，近期會收到關鍵的消息。',
+'生命中男性的能量影響很大，可能是伴侶、父親或某位男性。',
+'生命中女性的能量影響很大，可能是你自己或身邊的女性。',
+'長輩與清淨的能量在護著你，適合拜拜、祈福、靜心。',
+'光明的能量還在，阻礙只是暫時的，運勢有回升的力量。',
+'情緒與陰性能量比較重，容易夜裡想很多、睡不安穩。',
+'解答就在眼前，找到對的方法，卡住的地方就能打開。',
+'財富與流動的能量在身邊，錢有進來，但要留意守不守得住。',
+'運勢停在原地，看似穩定其實被卡住，需要外力推一把。',
+'業力的能量很重，像背著不屬於這一世的課題，壓力特別大。'];
+const ORD=['第一張','第二張','第三張'];
+function analysis(ob){
+ const body=S.drawn.map((c,i)=>`${ORD[i]}「${C[c]}」：${LM[c]}`).join('');
+ const end=ob.length?`三張牌放在一起看，${ob.map(c=>'「'+C[c]+'」').join('')}帶出了阻礙的訊息，代表目前的卡關不只是時機問題，而是有能量在干擾運勢。下面塔羅確認的干擾來源，就是需要優先處理的地方。`:'三張牌沒有出現阻礙牌，目前的卡關比較像時機和狀態的問題，不是外來能量的干擾。照顧好作息和心念，運勢自然會慢慢回升。';
+ return `<h3 style="margin-top:18px">牌面解析</h3><p>${body}</p><p>${end}</p>`;
+}
+const FEEL=['睡不好、容易半夜醒來','夢很多，醒來很累','常常覺得毛骨悚然','身體不舒服，卻查不出原因','思緒無法集中','莫名恐懼、緊張','肩頸、背後常覺得沉重','情緒起伏大，容易煩躁','總覺得有人在看我','做什麼都卡在最後一步','錢財留不住、突然破財','常被小人針對、口舌是非多','感情或人際反覆出狀況','家裡長輩或家人接連不順','小擦撞、交通延誤不斷','常夢到過世的親人','去過喪事、醫院或陰廟後覺得怪怪的','整個人提不起勁、很疲累'];
+const SRC=[
+ ['流年運勢','今年的流年能量和你相沖，運勢起伏大、阻力多。'],
+ ['祖先業力','祖先那邊有未被照顧、未圓滿的事，正在牽動你的運勢。'],
+ ['家族業力','家族代代相傳的課題落在你身上，常見家人有相似的卡關。'],
+ ['前世業力','前世留下的因果與牽絆，讓今生同樣的課題反覆出現。'],
+ ['冤親債主','前世今生還沒了結的債與怨，讓事情反覆卡在最後一步。'],
+ ['妖魔鬼怪','類似偏神、前世契約這類較深的牽絆，需要正式處理才能解開。'],
+ ['精怪魍魎','在外面被路邊的陰靈卡到，身上沾了不屬於自己的能量。'],
+ ['偏神干擾','有不正的神靈能量在干擾，可能來自過去拜過或接觸過的宮壇。'],
+ ['其他','有牌面看不清楚的干擾，需要安排完整冤親債主占卜才能確認。']
+];
+const RIT={
+ jigai:['團體祭改儀式','除穢、避邪、收斂心神。迎請紫微大帝、玄天上帝、女媧娘娘、司命真君，清掉日常沾染的穢氣，讓氣運維持乾淨穩定。',[],'NT$600／份'],
+ tiger:['虎爺制煞儀式','虎爺咬煞驅邪、擋住衝煞、穩定氣場。適合連續不順、被小人或閒言閒語困擾、心悶情緒低落、容易累的人。',[],'NT$600／份'],
+ cai:['解煞化財儀式','化解卡在財運上的煞氣，讓漏掉的財慢慢回流。',[34,23,14,15],'NT$2,800／份'],
+ car:['擋車關儀式','為你唱誦消災解厄祈福疏文，幫交通工具清晦氣，守護出入平安。適合流年犯車關、近期有遠行、天天通勤，或反覆小擦撞的人。',[1,22,10,3],'NT$600／份'],
+ anc:['祖先療癒儀式','奉請女媧娘娘、觀音菩薩，協助祖先安詳放下對子孫的影響，讓祖先的福報傳給你。適合諸事不順找不出原因、家族雙姓氏、婚姻出狀況的人。',[8,4,5,30],'NT$2,800／份'],
+ amitabha:['阿彌陀佛解業消災祈福法會','藉阿彌陀佛的慈悲與燃燈功德照破無明，解業消災、護佑平安。適合諸事不順、官非不斷、心神不寧、身體長期莫名不適的人。',[21,6,16,19],'NT$2,800／份'],
+ pjigai:['個人祭改儀式','比團體祭改更強的祭改，適合明確被卡到的人。會先判斷你身上有沒有外在意識干擾，再恭請神明為你專屬改氣運、調和陰陽。',[7,11,32],'NT$2,800／份'],
+ karma:['斷業力儀式','斬斷反覆牽絆你的業力線，讓舊的劇情不再重演。',[36,11,25,7],'需先完成冤親債主解析占卜，再安排儀式']
+};
+const MAJ='愚者,魔術師,女祭司,皇后,皇帝,教皇,戀人,戰車,力量,隱者,命運之輪,正義,吊人,死神,節制,惡魔,高塔,星星,月亮,太陽,審判,世界'.split(',');
+const RK='一,二,三,四,五,六,七,八,九,十,侍者,騎士,皇后,國王'.split(',');
+const TAROT=MAJ.map((n,i)=>[n,i+2]);
+[['權杖',24],['寶劍',38],['錢幣',52],['聖杯',66]].forEach(([g,b])=>RK.forEach((r,i)=>TAROT.push([g+r,b+i])));
+const timg=n=>`tarot/${String(n).padStart(2,'0')}.jpg`;
+const LAMP='https://lamp.mikoherbhealing.com/img/cards/'; // 本地沒有 tarot 資料夾時，改用光明燈網站上的同一套百鬼塔羅
+
+/* 財庫：三庫各一張牌（主）＋問題（輔） */
+const KU={
+ t:{n:'天庫',s:'天生福報・貴人・機運',f:'天庫飽滿，福報與貴人運都在，機會來的時候要敢接。',e:'天庫偏虛，福報還在，但貴人與機運的流動少，容易錯過機會。',b:'天庫有破口，福報在漏，常覺得努力了沒被看見、機會總輪不到你。'},
+ d:{n:'地庫',s:'正財・工作・守得住的資產',f:'地庫穩固，靠努力賺來的錢守得住，正財運扎實。',e:'地庫偏虛，工作很努力，但累積的速度跟不上付出。',b:'地庫有破口，正財守不住，存一點就會被意外支出帶走。'},
+ w:{n:'水庫',s:'流動財・偏財・周轉',f:'水庫流動順暢，錢進得來也出得去，周轉沒有壓力。',e:'水庫流動偏慢，偏財和額外收入少，錢的流動卡卡的。',b:'水庫有破口，錢來得快去得更快，容易破財、被借錢或衝動花費。'}
+};
+const GOODW=[2,3,9,16,20,31,33,34,35],BADW=[6,7,8,10,11,14,21,23,36],THIEF=[7,10,14,23];
+const WQ=[
+ ['你的收入狀況比較像？',[['穩定，但很難變多',{t:-5}],['時好時壞、起伏很大',{w:-8}],['一直很努力，卻總是不夠用',{d:-8}]]],
+ ['存錢這件事？',[['存得住，慢慢在累積',{d:8}],['存一點就會有意外支出',{w:-8}],['幾乎存不下來',{d:-6,w:-6}]]],
+ ['貴人與機會？',[['常有人幫忙、介紹機會',{t:8}],['機會來了總是抓不住',{t:-6}],['常被借錢、被拖款',{w:-6,d:-4}]]],
+ ['最近一年的財運？',[['有突然的破財',{w:-10}],['工作或事業卡住',{d:-8}],['還算平順',{t:4,d:4}]]],
+ ['你花錢的習慣？',[['花在自己身上會有罪惡感',{t:-5}],['常常衝動消費',{w:-8}],['很節省，但錢還是不見',{d:-5,w:-5}]]]
+];
+
+const S={test:'wealth',name:'',bday:'',zod:'',ans:[],chk:new Set(),drawn:[]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0)}
+function hash(str){let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);return h1>>>0}
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function seed(x){const wk=Math.floor((Date.now()+8*3600e3)/(7*864e5));return hash([S.test,S.name,S.bday,S.zod,wk,x].join('|'))}
+
+/* 使用統計：送到若暘機器人；自己的手機開一次 ?me=1 就不會被算進去 */
+const TRACK='https://dou.littlesilverwolf18.workers.dev/t';
+let ME=false;try{if(/[?&]me=1/.test(location.search))localStorage.setItem('ry_me','1');ME=localStorage.getItem('ry_me')==='1'}catch(e){}
+let SRC_TAG='';try{const m=location.search.match(/[?&]src=([a-z_]{1,12})/);if(m)sessionStorage.setItem('ry_src',m[1]);SRC_TAG=sessionStorage.getItem('ry_src')||''}catch(e){}
+function track(e){if(ME)return;try{const u=TRACK+'?e='+e+(SRC_TAG?'&s='+SRC_TAG:'');if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))fetch(u,{mode:'no-cors',keepalive:true}).catch(()=>{})}catch(err){}}
+track('visit');
+$('r-cta').addEventListener('click',()=>track('book_'+S.test));
+// 複製檢測結果
+function resultText(){
+  const box=$('r-box').cloneNode(true);
+  box.removeAttribute('id');
+  box.querySelectorAll('img').forEach(i=>i.remove());
+  box.style.cssText='position:absolute;left:-9999px;top:0;width:360px';
+  document.body.appendChild(box);
+  let t=box.innerText;box.remove();
+  t=t.replace(/\u00a0/g,' ').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  return '【若暘｜'+(S.test==='wealth'?'財庫檢測':'運勢能量檢測')+'結果】\n\n'+t+'\n\n'+location.origin+location.pathname;
+}
+async function copyText(t){
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);return true}}catch(e){}
+  const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,t.length);
+  let ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();return ok;
+}
+$('r-copy').addEventListener('click',async()=>{
+  const b=$('r-copy'),ok=await copyText(resultText());
+  track('copy_'+S.test);
+  b.textContent=ok?'✓ 已複製，可以貼到 LINE 給我':'複製失敗，請長按結果文字手動複製';
+  b.classList.toggle('done',ok);
+  setTimeout(()=>{b.textContent='複製檢測結果';b.classList.remove('done')},3500);
+});
+
+$('i-zod').innerHTML+=ZOD.map(z=>`<option>${z}</option>`).join('');
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+document.querySelectorAll('.choice').forEach(b=>b.onclick=()=>start(b.dataset.test));
+function start(t){track('start_'+t);S.test=t;S.ans=[];S.chk=new Set();S.drawn=[];$('p-title').textContent=t==='wealth'?'財庫檢測':'運勢能量檢測';$('p-err').textContent='';go('s-profile')}
+
+$('p-next').onclick=()=>{
+ const n=$('i-name').value.trim(),b=$('i-bday').value,z=$('i-zod').value;
+ if(!n||!b||!z){$('p-err').textContent='請把本名、生日、生肖都填好，才能準確請示。';return}
+ S.name=n;S.bday=b;S.zod=z;buildQuiz();go('s-quiz')
+};
+
+function buildQuiz(){
+ $('q-err').textContent='';
+ if(S.test==='wealth'){
+  $('q-title').textContent='你的財務狀況';$('q-hint').textContent='每題選一個最接近你的答案。';
+  $('q-box').innerHTML=WQ.map((q,i)=>`<div class="q radio"><h3>${i+1}. ${q[0]}</h3>${q[1].map((o,j)=>`<button class="opt" data-q="${i}" data-o="${j}">${o[0]}</button>`).join('')}</div>`).join('');
+  $('q-box').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const q=+b.dataset.q;S.ans[q]=+b.dataset.o;$('q-box').querySelectorAll(`[data-q="${q}"]`).forEach(x=>x.classList.toggle('sel',x===b))});
+ }else{
+  $('q-title').textContent='你最近有感覺哪邊不順嗎？';$('q-hint').textContent='勾選最近三個月內有感覺的，可以複選；都沒有也可以直接抽牌。';
+  $('q-box').innerHTML='<div class="q">'+FEEL.map((c,i)=>`<button class="opt" data-c="${i}">${c}</button>`).join('')+'</div>';
+  $('q-box').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.c;S.chk.has(i)?S.chk.delete(i):S.chk.add(i);b.classList.toggle('sel',S.chk.has(i))});
+ }
+}
+$('q-next').onclick=()=>{
+ if(S.test==='wealth'&&WQ.some((q,i)=>S.ans[i]===undefined)){$('q-err').textContent='還有題目沒有回答喔。';return}
+ buildDeck();go('s-draw')
+};
+
+const POS={wealth:['天庫','地庫','水庫'],energy:['運勢一','運勢二','運勢三']};
+function buildDeck(){
+ const r=rng(seed('deck'));const d=[...Array(36)].map((_,i)=>i+1);
+ for(let i=d.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[d[i],d[j]]=[d[j],d[i]]}
+ S.deck=d;S.drawn=[];
+ $('d-hint').innerHTML=`心裡默念你的名字與生日，憑直覺選出 <span class="count" id="d-n">3</span> 張牌。`;
+ $('d-area').innerHTML='<div class="deck">'+[...Array(12)].map((_,i)=>`<button class="card" data-i="${i}" aria-label="第${i+1}張牌"><div class="in"><div class="back"></div></div></button>`).join('')+'</div>';
+ $('d-area').querySelectorAll('.card').forEach(c=>c.onclick=()=>pick(c));
+}
+// 雷諾曼牌圖：直接用 Google Drive 下載下來的檔名；找不到時改用 01.jpg～36.jpg 的檔名
+const img=n=>`cards/LINE_ALBUM_雷諾曼牌卡_251225_${n}.jpg`;
+const img2=n=>`cards/${String(n).padStart(2,'0')}.jpg`;
+const cimg=(n,alt)=>`<img src="${img(n)}" data-alt="${img2(n)}" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt=''}" alt="${alt}">`;
+function face(n){return`<div class="face">${cimg(n,C[n])}</div>`}
+function pick(c){
+ if(c.classList.contains('picked')||S.drawn.length>=3)return;
+ S.drawn.push(S.deck[S.drawn.length]);c.classList.add('picked');
+ $('d-n').textContent=3-S.drawn.length;
+ if(S.drawn.length===3){
+  $('d-area').querySelectorAll('.card:not(.picked)').forEach(x=>x.classList.add('dim'));
+  setTimeout(reveal,700);
+ }
+}
+function reveal(){
+ const p=POS[S.test],en=S.test==='energy',ob=S.drawn.filter(c=>OB.includes(c));
+ $('d-hint').textContent=en?'三張牌代表你目前的運勢現況，看看有沒有受到能量阻礙。':'三張牌分別對應你的天庫、地庫、水庫。';
+ const verdict=en?`<p class="over" id="d-verdict" style="display:none">${ob.length?`牌面出現${ob.map(c=>'「'+C[c]+'」').join('')}，顯示目前運勢<b>有受到能量阻礙</b>。接下來用塔羅確認干擾來源。`:'三張牌沒有出現阻礙牌，目前運勢<b>沒有明顯的能量阻礙</b>。'}</p>`:'';
+ const label=en&&ob.length?'用塔羅確認干擾來源':'請示結果';
+ $('d-area').innerHTML='<div class="reveal">'+S.drawn.map((n,i)=>`<div><div class="lab">${p[i]}</div><div class="card"><div class="in"><div class="back"></div>${face(n)}</div></div></div>`).join('')+'</div>'+verdict+`<div class="stack" style="margin-top:20px"><button class="btn" id="d-go" disabled>${label}</button></div>`;
+ $('d-area').querySelectorAll('.reveal .card').forEach((c,i)=>setTimeout(()=>c.classList.add('flip'),400+i*650));
+ setTimeout(()=>{$('d-go').disabled=false;const v=$('d-verdict');if(v)v.style.display='block'},400+3*650);
+ $('d-go').onclick=en&&ob.length?buildTarot:analyze;
+ S.tarot=null;
+}
+function buildTarot(){
+ const r=rng(seed('tarot')),d=TAROT.map((_,i)=>i);
+ for(let i=d.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[d[i],d[j]]=[d[j],d[i]]}
+ S.tarot=SRC.map((_,i)=>({c:TAROT[d[i]],up:r()<.45}));
+ if(!S.tarot.some(t=>t.up))S.tarot[Math.floor(r()*8)].up=true;
+ S.tarot.forEach(t=>{new Image().src=timg(t.c[1])});
+ $('t-area').innerHTML='<div class="tgrid">'+S.tarot.map((t,i)=>`<div class="tcell"><button class="card tc" data-i="${i}" aria-label="翻開${SRC[i][0]}"><div class="in"><div class="back"></div><div class="face${t.up?'':' rev'}"><img src="${timg(t.c[1])}" data-alt="${LAMP}${String(t.c[1]).padStart(2,'0')}.jpg" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt=''}" alt="${t.c[0]}${t.up?'正位':'逆位'}"></div></div></button><div class="tl">${SRC[i][0]}</div><div class="ta" id="ta${i}"></div></div>`).join('')+'</div><div class="stack" style="margin-top:20px"><button class="btn ghost" id="t-all">全部翻開</button><button class="btn" id="t-go" disabled>請示結果</button></div>';
+ let open=0;
+ const flip=b=>{if(b.classList.contains('flip'))return;b.classList.add('flip');const i=+b.dataset.i,t=S.tarot[i];
+  setTimeout(()=>{$('ta'+i).innerHTML=`<span class="yn ${t.up?'y':'n'}">${t.up?'是':'否'}</span><small>${t.c[0]}・${t.up?'正位':'逆位'}</small>`},500);
+  if(++open===SRC.length)$('t-go').disabled=false};
+ $('t-area').querySelectorAll('.tc').forEach(b=>b.onclick=()=>flip(b));
+ $('t-all').onclick=()=>$('t-area').querySelectorAll('.tc').forEach((b,i)=>setTimeout(()=>flip(b),i*180));
+ $('t-go').onclick=analyze;
+ go('s-tarot');
+}
+function analyze(){
+ go('s-load');const t=['點香請示中…','翻牌對照因果…','整理能量訊息…'];let i=0;$('l-text').textContent=t[0];
+ const iv=setInterval(()=>{i++;if(i<t.length)$('l-text').textContent=t[i]},1000);
+ setTimeout(()=>{clearInterval(iv);S.test==='wealth'?showWealth():showEnergy();track('result_'+S.test);go('s-result')},3100);
+}
+
+const LV=[null,'輕微','中等','明顯'];
+function cardsMini(){const p=POS[S.test];return'<div class="mini">'+S.drawn.map((n,i)=>`<div><em>${p[i]}</em>${cimg(n,C[n])}<b>${C[n]}</b><em>${KW[n]}</em></div>`).join('')+'</div>'}
+const SRC_RIT={
+ '流年運勢':['car','amitabha'],
+ '祖先業力':['anc','amitabha'],
+ '家族業力':['anc','amitabha'],
+ '前世業力':['cai','karma','amitabha','pjigai'],
+ '冤親債主':['cai','amitabha','karma','pjigai'],
+ '妖魔鬼怪':['cai','amitabha','pjigai'],
+ '精怪魍魎':['cai','amitabha','pjigai'],
+ '偏神干擾':['cai'],
+ '其他':[]
+};
+function pickFourth(yes){
+ const r=rng(seed('rit')),sc={};
+ yes.forEach(y=>(SRC_RIT[y]||[]).forEach(k=>{sc[k]=(sc[k]||0)+1}));
+ const ks=Object.keys(sc);
+ if(!ks.length)return null;
+ if(yes.includes('精怪魍魎'))sc.pjigai+=1.5;
+ ks.forEach(k=>{sc[k]+=S.drawn.filter(c=>RIT[k][2].includes(c)).length*1.5+r()*.6});
+ return ks.reduce((a,b)=>sc[a]>=sc[b]?a:b);
+}
+function showEnergy(){
+ const ob=S.drawn.filter(c=>OB.includes(c));
+ let h=`<div class="step">檢測結果・僅供參考</div><h2>${esc(S.name)} 的運勢能量</h2>${cardsMini()}`;
+ if(!S.tarot){
+  h+=`<p class="over">三張牌沒有出現阻礙牌，目前運勢沒有受到明顯的能量干擾。</p>`+analysis([]);
+  h+=`<div class="rec"><h3>建議</h3><div class="r"><b>定期保養：${RIT.jigai[0]}</b><span class="pr">${RIT.jigai[3]}</span><p>沒有干擾時，團體祭改可以除穢、避邪、收斂心神，讓運勢維持在乾淨的狀態。</p></div><div class="r"><b>也可以看看：財庫檢測</b><p>能量乾淨的時候，最適合把財庫顧好、補滿。</p></div></div>`;
+  $('r-box').innerHTML=h;$('r-cta').textContent='官方 LINE 預約團體祭改';
+ }else{
+  const yes=S.tarot.map((t,i)=>t.up?SRC[i][0]:null).filter(Boolean);
+  h+=`<p class="over">牌面出現${ob.map(c=>'「'+C[c]+'」').join('')}，目前運勢有受到能量阻礙。塔羅確認有 ${yes.length} 項干擾來源。</p>`+analysis(ob)+`<h3 style="margin-top:18px">干擾來源確認</h3>`;
+  h+=S.tarot.map((t,i)=>t.up?`<div class="item src"><div class="hd"><h3>${SRC[i][0]}</h3><span class="lv l3">是</span></div><p class="muted">${t.c[0]}・正位</p><p>${SRC[i][1]}</p></div>`:'').join('');
+  const spirit=['妖魔鬼怪','精怪魍魎','偏神干擾'].some(x=>yes.includes(x));
+  const k4=pickFourth(yes);
+  const jg=RIT.jigai;
+  const extra=yes.includes('祖先業力')?['anc',...(k4&&k4!=='anc'?[k4]:[])]:(k4?[k4]:[]); // 祖先業力一定推祖先療癒
+  const rits=[...(spirit?[RIT.tiger,jg]:[jg,RIT.tiger]),...extra.map(k=>RIT[k])];
+  const pian=yes.includes('偏神干擾')?'有偏神干擾的話，占卜時也會一起了解偏神想傳達的訊息。':'';
+  h+=`<div class="rec"><h3>建議處理方向</h3><div class="r"><b>優先：完整「冤親債主解析占卜」</b><span class="pr">NT$1,200／30 分鐘，或文字報告一份</span><p>能量干擾常常是好幾個原因綜合在一起。完整占卜會幫你確認干擾的對象與因緣，看清楚卡卡的運勢從哪裡來，再決定先處理哪一個。${pian}</p></div>`;
+  h+=rits.map((r,i)=>`<div class="r"><b>${['一','二','三','四'][i]}、${r[0]}</b>${r[3]?`<span class="pr">${r[3]}</span>`:''}<p>${r[1]}</p></div>`).join('')+'</div>';
+  $('r-box').innerHTML=h;$('r-cta').textContent='官方 LINE 預約冤親債主解析占卜';
+ }
+ $('r-other').textContent='也測測財庫檢測';$('r-other').onclick=()=>start('wealth');
+}
+function wealthScore(){
+ const k3=['t','d','w'],r=rng(seed('j')),sc={};
+ k3.forEach((k,i)=>{const c=S.drawn[i];sc[k]=(GOODW.includes(c)?78:BADW.includes(c)?34:56)+r()*8-4});
+ S.ans.forEach((a,q)=>{const d=WQ[q][1][a][1];for(const k in d)sc[k]+=d[k]});
+ k3.forEach(k=>sc[k]=Math.round(Math.min(92,Math.max(15,sc[k]))));
+ if(k3.every(k=>sc[k]>=70)){const lo=k3.reduce((a,b)=>sc[a]<=sc[b]?a:b);sc[lo]=64}
+ return sc;
+}
+const KR={t:['寄天庫儀式','向天官大帝修補福緣與福報。天庫是本命福德財庫，失言、做事失德都會折損，補足後貴人與財運才接得住。'],d:['還地庫儀式','向地官大帝祈求赦罪消愆，整理累世的欠帳。地庫是正財財庫，還了之後工作卡關、小人干擾會減少，收入更穩。'],w:['補水庫儀式','向水官大帝填補財庫破口。水庫是現世財庫，補好之後進來的錢更留得住，現金流更順。']};
+function showWealth(){
+ const sc=wealthScore(),k3=['t','d','w'],st=v=>v>=70?'f':v>=45?'e':'b',SN={f:'庫滿',e:'庫虛',b:'庫破'},SL={f:1,e:2,b:3};
+ const lo=k3.reduce((a,b)=>sc[a]<=sc[b]?a:b),broken=k3.filter(k=>st(sc[k])==='b');
+ const over=broken.length>1?`你的財庫有 ${broken.length} 處破口，錢不是賺不到，而是一直在漏。先補庫，再談開源。`:st(sc[lo])==='b'?`${KU[lo].n}有明顯破口，這是目前財運最需要先處理的地方。`:`財庫整體還撐得住，但${KU[lo].n}偏虛，補起來之後，錢會比較容易留下來。`;
+ let h=`<div class="step">檢測結果・僅供參考</div><h2>${esc(S.name)} 的財庫狀態</h2>${cardsMini()}<p class="over">${over}</p>`;
+ h+=k3.map((k,i)=>{const s=st(sc[k]);return`<div class="item"><div class="hd"><h3>${KU[k].n} <span class="muted">${KU[k].s}</span></h3><span class="lv l${SL[s]}">${SN[s]}</span></div><div class="bar"><span style="width:${sc[k]}%"></span></div><div class="hd"><span class="muted">對應牌：${C[S.drawn[i]]}（${KW[S.drawn[i]]}）</span><span class="pct">${sc[k]}%</span></div><p>${KU[k][s]}</p></div>`}).join('');
+ const need=[lo,...k3.filter(k=>k!==lo&&st(sc[k])!=='f')];
+ h+=`<div class="rec"><h3>建議處理方向</h3><div class="r"><b>優先：完整財庫能量檢測</b><span class="pr">NT$600／份</span><p>完整檢測會看清楚漏財的原因，是因果、流年，還是外在的煞，再安排最適合你的補庫方式。</p></div>`+need.map((k,i)=>`<div class="r"><b>${['一','二','三'][i]}、${KR[k][0]}</b><span class="pr">NT$2,800／份</span><p>${KR[k][1]}</p></div>`).join('');
+ if(S.drawn.some(c=>THIEF.includes(c))&&broken.length)h+=`<div class="r"><b>${['一','二','三','四'][need.length]}、虎爺制煞儀式</b><span class="pr">NT$600／份</span><p>牌面有小人、耗損的訊息。請虎爺守財擋小人，避免補好的財庫又被外力破掉。</p></div>`;
+ h+=`</div>`;
+ $('r-box').innerHTML=h;$('r-cta').textContent='官方 LINE 預約補庫儀式';
+ $('r-other').textContent='也測測運勢能量檢測';$('r-other').onclick=()=>start('energy');
+}
+}
+</script>
+</body>
+</html>
